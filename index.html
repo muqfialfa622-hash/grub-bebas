@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GRUP BEBAS — GB Memory Archive</title>
+<meta name="description" content="GB Memory Archive — tempat menyimpan cerita, perjalanan, dan kenangan GRUP BEBAS dari kelas 7 SMP sampai sekarang di SMK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loading-screen" aria-hidden="true">
+  <div class="loading-inner">
+    <div class="loading-mark">GRUP BEBAS</div>
+    <p class="loading-text">Memuat kenangan<span class="loading-dots"><span>.</span><span>.</span><span>.</span></span></p>
+    <div class="loading-bar"><span></span></div>
+  </div>
+</div>
+
+<canvas id="particle-canvas" aria-hidden="true"></canvas>
+<div id="cursor-glow" aria-hidden="true"></div>
+
+<header class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#home" class="brand" aria-label="GRUP BEBAS — kembali ke beranda">
+      <span class="brand-mark">GB</span>
+      <span class="brand-name">GRUP&nbsp;BEBAS ONLY</span>
+    </a>
+
+    <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#kenangan" class="nav-link">Kenangan</a>
+      <a href="#perjalanan" class="nav-link">Perjalanan</a>
+      <a href="#tentang-gb" class="nav-link">Tentang </a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="section hero" id="home">
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-logo-wrap reveal" data-reveal="fade-up">
+        <img src="asset/buaya hijau.png" alt="Logo GRUP BEBAS" class="hero-logo">
+      </div>
+
+      <p class="eyebrow reveal" data-reveal="fade-up" data-delay="1">7 SMP - SEKARANG</p>
+
+      <h1 class="hero-title reveal" data-reveal="fade-up" data-delay="2">GRUP BEBAS</h1>
+
+      <p class="hero-subtitle reveal" data-reveal="fade-up" data-delay="3">
+        AWAL KITA CUMAN KENALAN BIASA,SEKARANG MENJADI SAHABAT SELAMANYA,SELAMAT BERJUANG SEMUANYA.
+      </p>
+
+      <p class="hero-tagline reveal" data-reveal="fade-up" data-delay="4">
+        "NAKAL BARENG SUKSES JUGA HARUS BARENG"
+      </p>
+
+      <div class="hero-actions reveal" data-reveal="fade-up" data-delay="5">
+        <a href="#kenangan" class="btn btn-primary" data-ripple>Lihat Kenangan</a>
+        <a href="#perjalanan" class="btn btn-ghost" data-ripple>Perjalanan KITA</a>
+      </div>
+
+      <div class="counters reveal" data-reveal="fade-up" data-delay="6">
+        <div class="counter-item">
+          <span class="counter-number" data-count="4" data-suffix="">0</span>
+          <span class="counter-label">Admin</span>
+        </div>
+        <div class="counter-divider" aria-hidden="true"></div>
+        <div class="counter-item">
+          <span class="counter-number" data-count="24" data-suffix="+">0</span>
+          <span class="counter-label">Member</span>
+        </div>
+        <div class="counter-divider" aria-hidden="true"></div>
+        <div class="counter-item">
+          <span class="counter-number counter-infinity">∞</span>
+          <span class="counter-label">Memory</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span></span>
+      <p>scroll</p>
+    </div>
+
+    <div class="floaters" aria-hidden="true">
+      <span class="floater f1"></span>
+      <span class="floater f2"></span>
+      <span class="floater f3"></span>
+    </div>
+  </section>
+
+  <section class="section about-intro" id="apa-itu-gb">
+    <div class="container">
+      <p class="eyebrow reveal" data-reveal="fade-up">Apa Itu GRUP BEBAS?</p>
+      <h2 class="section-title reveal" data-reveal="fade-up" data-delay="1">BUKAN HANYA SEBUAH NAMA...</h2>
+
+      <div class="about-grid">
+        <p class="about-text reveal" data-reveal="fade-up" data-delay="2">
+          GRUP BEBAS adalah sebuah grup pertemanan yang perjalanan ceritanya dimulai sejak masa SMP.
+          Dari awal masuk kelas 7, mulai saling mengenal, bercanda bersama, menghadapi tugas sekolah bersama.
+        </p>
+        <p class="about-text reveal" data-reveal="fade-up" data-delay="3">
+          KELAS 8,adalah masa masa terindah smp,kita tertawa ceria,bercanda bersama,dan melakukan apa yg kita inginkan.tidak ada beban hidup yang kita pikirkan hanya tugas sekolah yang selalu kita pikirkan.
+        </p>
+        <p class="about-text reveal" data-reveal="fade-up" data-delay="4">
+          KELAS 9 adalah masa masa yang sangat kita rindukan dan memikirkan masa depan kita,memikirkan sekolah impian kita sendiri,
+          bahkan kita ingin sekali balik ke kelas 7,Sekarang kami sudah melanjutkan perjalanan ke jenjang SMK. Walaupun keadaan dan lingkungan berubah, kenangan dari masa SMP tetap menjadi bagian dari cerita yang tidak akan hilang.
+        </p>
+      </div>
+
+      <blockquote class="big-quote reveal" data-reveal="fade-up" data-delay="5">
+        "Waktu boleh berjalan, sekolah boleh berganti,<br class="quote-break"> tapi kenangan kita tidak akan pernah tergantikan."
+      </blockquote>
+
+      <p class="hero-description reveal" data-reveal="fade-up" data-delay="6">
+        GRUP BEBAS bukan hanya nama sebuah grup. GB adalah kumpulan cerita, candaan, masalah, perjalanan,
+        dan momen-momen sederhana yang akhirnya menjadi kenangan berharga untuk kita bersama.
+      </p>
+    </div>
+  </section>
+
+  <section class="section gallery-section" id="kenangan">
+    <div class="container">
+      <p class="eyebrow reveal" data-reveal="fade-up">ALBUM KENANGAN</p>
+      <h2 class="section-title reveal" data-reveal="fade-up" data-delay="1">GALERI GRUP BEBAS</h2>
+      <p class="section-subtitle reveal" data-reveal="fade-up" data-delay="2">
+        Beberapa foto mungkin terlihat sederhana, tetapi setiap foto menyimpan banyak cerita.
+      </p>
+
+      <div class="gallery-grid" id="gallery-grid">
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="OUTING CLASS" data-year="KELAS 9 SMP" data-index="01"
+          data-desc="OUTING CLASS SMP AMALIAH.">
+         <span class="memory-photo mp-1"
+          style="--src: url('asset/balai kartini.jpeg');"
+          data-num="01"></span>
+          <span class="memory-info">
+            <span class="memory-num"> Kenangan 01 </span>
+            <span class="memory-title"> OUTING CLASS </span>
+            <span class="memory-year"> MUSEUM KEPRESIDENAN RI BALAI KIRTI-MONUMEN PETA </span>
+          </span>
+        </button>
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="BUKBER ABIL" data-year="10 SMK" data-index="02"
+          data-desc="BERBUKA LAH DENGAN YANG MANIS,AGAR HARI MU SELALU MANIS.">
+          <span class="memory-photo mp-2"
+          style="--src: url('asset/bukber.jpeg');"
+          data-num="02"></span>
+          <span class="memory-info">
+            <span class="memory-num"> Kenangan #02 </span>
+            <span class="memory-title"> BUKBER AWAL PUASA </span>
+            <span class="memory-year"> BUKBER BERSAMA GRUP BEBAS </span>
+          </span>
+        </button>
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="MOMEN TIDAK PERNAH DILUPAKAN" data-year="Kelas 8 SMP" data-index="03"
+          data-desc="KENANGAN MANIS KELAS 9 ADALAH DI CEGAT POLISI DI JALAN 1 ANGKATAN.">
+         <span class="memory-photo mp-3"
+          style="--src: url('asset/outing class.jpeg');"
+          data-num="03"></span>
+          <span class="memory-info">
+            <span class="memory-num">Kenangan #03</span>
+            <span class="memory-title">DICEGAT POLISI</span>
+            <span class="memory-year">DICEGAT POLISI WAKTU MAU KE BALAI KIRTI</span>
+          </span>
+        </button>
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="Tiga Tahun yang Tak Terlupakan" data-year="Meninggalkan Kelas, Membawa Kenangan yang indah" data-index="04"
+          data-desc="Tiga tahun penuh cerita akhirnya sampai di penghujung. Kita berpisah untuk mengejar masa depan masing-masing, tapi kenangan bersama GRUP BEBAS akan tetap kita bawa.">
+          <span class="memory-photo mp-4"
+           style="--src: url('asset/lulus\ smp.jpeg');"
+           data-num="04"></span>
+          <span class="memory-info">
+            <span class="memory-num">Kenangan #04</span>
+            <span class="memory-title">LULUS SMP</span>
+            <span class="memory-year">Akhir dari Satu Cerita</span>
+          </span>
+        </button>
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="KENANGAN KELAS" data-year="Kelas 9 SMP" data-index="05"
+          data-desc="SELALU ADA MOMEN BERCANDA,SEDIH,AMARAH,DAN CAPEK DI KELAS 9.TAPI KITA SALING MENJAGA SATU SAMA LAIN">
+          <span class="memory-photo mp-5"
+           style="--src: url('asset/sekolah.jpeg');"
+           data-num="05"></span>
+          <span class="memory-info">
+            <span class="memory-num"> Kenangan #05 </span>
+            <span class="memory-title"> KENANGAN INDAH DI KELAS </span>
+            <span class="memory-year"> SELALU ADA CERITA DAN MOMEN HANGAT DI KELAS </span>
+          </span>
+        </button>
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="MABIT " data-year="Kelas 9 SMP" data-index="06"
+          data-desc="Salah satu foto yang setiap kali dilihat lagi pasti bikin ketawa sendiri,banyak hal hal seru yang tak bisa di ceritakan saat mabit.">
+          <span class="memory-photo mp-6"
+           style="--src: url('asset/mabit.jpeg');"
+           data-num="06"></span>
+          <span class="memory-info">
+            <span class="memory-num"> Kenangan #06 </span>
+            <span class="memory-title"> MABIT </span>
+            <span class="memory-year"> MENGINAP DI SEKOLAH DAN KENANGAN INDAH DI MALAM HARI </span>
+          </span>
+        </button>
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="STUDY TOUR JOGJA" data-year="Kelas 8 SMP" data-index="07"
+          data-desc="Perjalanan bersama yang dipenuhi tawa, cerita, dan momen seru. Sebuah hari sederhana yang akhirnya menjadi salah satu kenangan indah kita semua.">
+          <span class="memory-photo mp-7"
+           style="--src: url('asset/jogja.jpeg');"
+           data-num="07"></span>
+          <span class="memory-info">
+            <span class="memory-num">Kenangan #07</span>
+            <span class="memory-title">STUDY TOUR</span>
+            <span class="memory-year">JOGJA KALA ITU </span>
+          </span>
+        </button>
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="TAHUN BARU" data-year="10 SMK" data-index="08"
+          data-desc="Lima tahun bukan waktu yang sebentar. Banyak tawa, cerita, masalah, dan momen yang sudah kita lewati bersama. Waktu mungkin membawa kita ke jalan yang berbeda, tapi persahabatan dan kenangan yang sudah terukir akan tetap menjadi bagian dari cerita kita.">
+          <span class="memory-photo mp-8"
+           style="--src: url('asset/main\ iman.jpeg');"
+           data-num="08"></span>
+          <span class="memory-info">
+            <span class="memory-num"> Kenangan #08 </span>
+            <span class="memory-title"> MERAYAKAN TAHUN BARU 2025 </span>
+            <span class="memory-year"> TAK TERASA KITA SUDAH BERSAHABAT 5 TAHUN SAMPAI SEKARANG. </span>
+          </span>
+        </button>
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="RANDOM FOTO" data-year="10 SMK" data-index="09"
+          data-desc="SELALU ADA CANDA TAWA DI ANTARA KITA,SAMPAI MELAKUKAN HAL RANDOM BERSAMA.">
+         <span class="memory-photo mp-9"
+           style="--src: url('asset/tidak\ bisa\ diem.jpeg');"
+           data-num="09"></span>
+          <span class="memory-info">
+            <span class="memory-num"> Kenangan #09 </span>
+            <span class="memory-title"> RANDOM FOTO </span>
+            <span class="memory-year"> SERANDOM ITUKAH KITA... </span>
+          </span>
+        </button>
+
+        <button class="memory-card reveal" data-reveal="fade-up" type="button"
+          data-title="GRUP BEBAS" data-year="KELAS 9 SMP" data-index="10"
+          data-desc="Grup bebas yang awalnya cuma tempat bercanda, ngobrol, dan ketawa bareng. Tapi siapa sangka, semua momen kecil ini bakal jadi kenangan yang kita bawa sampai dewasa. 
+          Semoga suatu hari nanti kita semua sudah punya keluarga dan anak masing-masing, lalu bisa berkumpul lagi dan cerita tentang masa-masa ini.">
+          <span class="memory-photo mp-10"
+           style="--src: url('asset/disiram.jpeg');"
+           data-num="10"></span>
+          <span class="memory-info">
+            <span class="memory-num">Kenangan #10</span>
+            <span class="memory-title"> GRUP BEBAS </span>
+            <span class="memory-year"> KENANGAN YANG TAIDAK AKAN PERNAH TERLUPAKAN </span>
+          </span>
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Tutup foto">&times;</button>
+      <div class="lightbox-photo" id="lightbox-photo" aria-hidden="true"></div>
+      <p class="lightbox-num" id="lightbox-num">Kenangan #01</p>
+      <h3 class="lightbox-title" id="lightbox-title">Judul foto</h3>
+      <p class="lightbox-year" id="lightbox-year">Tahun / kelas</p>
+      <p class="lightbox-desc" id="lightbox-desc">Deskripsi foto.</p>
+    </div>
+  </div>
+
+  <section class="section timeline-section" id="perjalanan">
+    <div class="container">
+      <p class="eyebrow reveal" data-reveal="fade-up">Awal sampai Akhir</p>
+      <h2 class="section-title reveal" data-reveal="fade-up" data-delay="1">Perjalanan Grup Bebas</h2>
+      <p class="section-subtitle reveal" data-reveal="fade-up" data-delay="2">
+       DARI KELAS 7 SAMPAI SEKARANG - KENANGAN KITA TIDAK AKAN PERNAH TERLUPAKAN.
+      </p>
+
+      <div class="timeline" id="timeline">
+
+        <div class="timeline-item" data-reveal="timeline">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-tag">Kelas 7 SMP</span>
+            <h3 class="timeline-heading">Awal dari cerita kita</h3>
+            <p class="timeline-text">Hari pertama kelas 7,belum saling kenal,masih malu malu,tapi di ruang kelas itu terbentuk lah sebuah grup pertama yaitu crocodile yang cuman beberapa anggota sebelum banyak seperti grup bebas.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal="timeline">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-tag">Kelas 8 SMP</span>
+            <h3 class="timeline-heading">Mulai Banyak Cerita</h3>
+            <p class="timeline-text">Mulai banyak momen, candaan, kegiatan bersama, dan pengalaman baru. Grup yang tadinya kecil, perlahan menjadi grup bebas dengan anggota 22 orang.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal="timeline">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-tag">Kelas 9 SMP</span>
+            <h3 class="timeline-heading">Tahun Terakhir SMP</h3>
+            <p class="timeline-text">Mulai sadar bahwa masa SMP akan segera berakhir. Ada perpisahan, kenangan, dan banyak hal yang tidak terasa sudah dilewati bersama.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal="timeline">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-tag">Lulus SMP</span>
+            <h3 class="timeline-heading">Sampai Jumpa, Bukan Selamat Tinggal</h3>
+            <p class="timeline-text">Walaupun berbeda sekolah, kenangan selama SMP tetap dibawa.Kita boleh berpisah, tapi cerita GB nggak akan pernah selesai.
+             Karena beberapa kenangan memang dibuat untuk dikenang, bukan untuk dilupakan..</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal="timeline">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card timeline-current">
+            <span class="timeline-tag">SMK — Sekarang</span>
+            <h3 class="timeline-heading">Chapter Baru</h3>
+            <p class="timeline-text">Memasuki kehidupan SMK dengan lingkungan baru, teman baru, dan tantangan baru. GRUB BEBAS tetap berjalan, hanya dengan cerita yang berbeda.Sukses selalu untuk kita semua.
+             Semoga langkah kita ke depan membawa kesuksesan dan kebahagiaan masing-masing. Jangan lupa, kita pernah berjuang dan tertawa bersama sebagai GRUP BEBAS.</p>
+          </div>
+        </div>
+
+        <div class="timeline-line" aria-hidden="true"><span class="timeline-line-fill" id="timeline-fill"></span></div>
+      </div>
+
+      <div class="current-chapter reveal" data-reveal="fade-up">
+        <span class="current-chapter-label">Current Chapter</span>
+        <span class="current-chapter-value">SMK — Chapter Baru</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section future-message" id="pesan">
+    <div class="container container-narrow">
+      <p class="eyebrow reveal" data-reveal="fade-up">SEBUAH PESAN</p>
+      <h2 class="section-title reveal" data-reveal="fade-up" data-delay="1">Untuk Kita di Masa Depan</h2>
+
+      <div class="future-text" id="future-text">
+        <p data-line>Suatu hari nanti mungkin kita akan sibuk dengan kehidupan masing-masing. Mungkin jarang bertemu, jarang ngobrol, atau bahkan berada di tempat yang berbeda.</p>
+        <p data-line>Tapi semoga ketika melihat kembali website ini, kita bisa mengingat bahwa pernah ada masa ketika kita tumbuh bersama, tertawa bersama, dan membuat banyak cerita sederhana yang ternyata sangat berarti.</p>
+        <p data-line>Jangan lupakan perjalanan yang pernah kita lalui bersama.</p>
+        <p data-line class="future-highlight">Karena sebelum menjadi siapa kita nanti, kita pernah menjadi bagian dari GRUP BEBAS.
+          "SUKSES SELALU KALIAN SEMUA"
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section about-gb" id="tentang-gb">
+    <div class="container container-narrow">
+      <div class="about-gb-card reveal" data-reveal="fade-up">
+        <div class="about-gb-logo" role="img" aria-label="Logo GRUP BEBAS">GB</div>
+        <h2 class="about-gb-name">GRUP BEBAS</h2>
+        <p class="about-gb-years">Berdiri sejak 2022 &middot; SMP &rarr; SMK</p>
+        <p class="about-gb-desc">
+          Kami mungkin tidak memiliki hubungan darah, tetapi waktu, tawa, masalah, dan cerita yang kami lewati bersama membuat kami terasa seperti keluarga.
+          Berawal dari sekumpulan anak yang bertemu di kelas 7 SMP, tanpa sadar kami menciptakan begitu banyak kenangan yang akan terus melekat sampai nanti. Dari bercanda tanpa alasan, saling membantu, sampai melewati masa-masa sulit bersama.
+          Waktu boleh membawa kami ke jalan yang berbeda, tetapi satu hal yang tidak akan berubah: kami pernah menjadi bagian dari cerita satu sama lain.
+          GRUP BEBAS — bukan sekadar nama, tapi sebuah cerita yang akan selalu kami ingat.
+        </p>
+
+        <div class="archive-box">
+          <span class="archive-label">Memories of that time</span>
+          <p class="archive-text">Website kecil untuk menyimpan cerita yang terlalu berharga untuk dilupakan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-copy">&copy; 2026 GRUP BEBAS — Memories of that time</p>
+    <p class="footer-made">Created by the "Bebas" group.</p>
+  </div>
+</footer>
+
+<button id="back-to-top" class="back-to-top" aria-label="Kembali ke atas halaman" data-ripple>
+  <span aria-hidden="true">&uarr;</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
